@@ -1,0 +1,14 @@
+[package]
+name = "rust-screen-capture"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+xcap = "0.8.2"
+image = "0.25.9"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
